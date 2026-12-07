@@ -1,0 +1,129 @@
+header{
+    background-image: url(../images/GameDevBannerNEw.png);
+    background-size: cover;
+    min-height: 60vh;
+    background-position: center;
+}
+
+h1{
+    text-align: center;
+color: rgb(246, 212, 241);
+text-shadow:0 0 10px rgb(247, 134, 230),0 0 10px rgb(184, 57, 165);
+font-size: 75px;
+}
+
+#title{
+   background-color: rgb(32, 46, 84);
+   padding-bottom: 1vh;
+   padding-top: 2vh;
+          -webkit-box-shadow: 1px 4px 14px 6px rgba(0,0,0,0.95);
+    box-shadow: 1px 4px 14px 6px rgba(0,0,0,0.95);
+}
+
+.marquee-container {
+  width: 100%;
+  overflow: hidden; /* Hides text outside the container */
+  white-space: nowrap; /* Prevents text from wrapping to a new line */
+  box-sizing: border-box;
+}
+
+.marquee-text {
+  display: inline-block;
+  animation: moveLeftToRight 8s linear infinite;
+      text-align: center;
+
+color: rgb(246, 212, 241);
+text-shadow:0 0 10px rgb(247, 134, 230),0 0 10px rgb(184, 57, 165);
+}
+
+@keyframes moveLeftToRight {
+  0% {
+    transform: translateX(-100%); /* Starts completely off-screen to the left */
+  }
+  100% {
+    transform: translateX(100vw); /* Moves completely off-screen to the right */
+  }
+}
+
+#info{
+  padding-top: 30px;
+  background-color: rgb(32, 46, 84);
+  text-align: center;
+  color: rgb(246, 212, 241);
+text-shadow:0 0 10px rgb(247, 134, 230),0 0 10px rgb(184, 57, 165);
+}
+
+.bg-blueish{
+  background-color: rgb(24, 34, 63);
+}
+
+form{
+  text-align: center;
+    color: rgb(246, 212, 241);
+text-shadow:0 0 2px rgb(247, 134, 230),0 0 2px rgb(184, 57, 165);
+  background-color: rgb(32, 46, 84);
+}
+
+#Story{
+  min-height: 450px;
+}
+
+.form-control{
+  background-color: #243569;
+}
+.form-control:focus{
+  background-color: #a3acc7;
+}
+
+.form-control::placeholder {
+  color: #e6db81; /* Replace with your desired hex, RGB, or color name */
+  opacity: 1;     /* Ensures Firefox displays the exact color without dimming it */
+}
+.form-control::placeholder:focus {
+  color: #243569; /* Replace with your desired hex, RGB, or color name */
+  opacity: 1;     /* Ensures Firefox displays the exact color without dimming it */
+}
+
+.btn-primary {
+    background-color: rgb(246, 212, 241);
+    border-color: rgb(246, 212, 241);
+    color: rgb(24, 34, 63);
+}
+
+.btn-primary:hover {
+    background-color: rgb(247, 134, 230);
+    border-color: rgb(247, 134, 230);
+    color: rgb(24, 34, 63);
+}
+
+footer {
+    color: rgb(246, 212, 241);
+    font-size: 14px;
+}
+
+#reflection {
+    color: rgb(246, 212, 241);
+    font-family: 'Roboto', sans-serif;
+}
+
+#reflection h2 {
+    text-shadow:
+        0 0 10px rgb(247, 134, 230),
+        0 0 10px rgb(184, 57, 165);
+}
+
+#storyOutput {
+    padding: 15px;
+}
+
+.form-select {
+    background-color: #243569;
+    color: rgb(246, 212, 241);
+}
+
+.form-select:focus {
+    background-color: #a3acc7;
+    color: #243569;
+    border-color: rgb(247, 134, 230);
+    box-shadow: 0 0 0 0.2rem rgba(247, 134, 230, 0.3);
+}
